@@ -32,7 +32,7 @@ nginx -g "daemon off;" &
 NGINX_PID=$!
 
 echo "[entrypoint] démarrage ttyd (terminal web, auth basique)"
-ttyd --port 7681 --interface 127.0.0.1 -c "${TERM_USER}:${TERM_PASS}" \
+ttyd --port 7681 --interface 127.0.0.1 -W -c "${TERM_USER}:${TERM_PASS}" \
      tmux new -A -s main &
 TTYD_PID=$!
 
