@@ -94,14 +94,19 @@ async function openEditor(name) {
   } else {
     cm.setValue('#!/usr/bin/env python3\n\n');
   }
-  modal.classList.remove('hidden');
-  setTimeout(() => cm.refresh(), 50);
+modal.classList.remove('hidden');
+requestAnimationFrame(() => {
+  requestAnimationFrame(() => {
+    cm.setSize('100%', '100%');
+    cm.refresh();
+  });
+});
 }
 
 document.getElementById('btn-new').onclick = () => openEditor(null);
 document.getElementById('btn-refresh').onclick = refresh;
 document.getElementById('editor-close').onclick = () => modal.classList.add('hidden');
-
+window.addEventListener('resize', () => { if (cm) cm.refresh(); });
 document.getElementById('editor-save').onclick = async () => {
   const name = nameInput.value.trim();
   if (!name.endsWith('.py')) { alert('Le nom doit finir par .py'); return; }
