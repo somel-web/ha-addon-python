@@ -24,6 +24,6 @@ button:hover { background: #6272a4; }
 .modal-header { display: flex; align-items: center; gap: 12px; padding: 10px; background: #21222c; }
 .modal-header input[type=text], .modal-header input { background: #44475a; border: none; color: #eee; padding: 6px; border-radius: 4px; }
 #editor-name { flex: 1; }
-#editor-cm { flex: 1; overflow: auto; }
+#editor-cm { flex: 1; overflow: auto; min-height: 0; }
 .modal-footer { display: flex; justify-content: space-between; align-items: center; padding: 10px; background: #21222c; }
 .CodeMirror { height: 100%; font-size: 14px; }
