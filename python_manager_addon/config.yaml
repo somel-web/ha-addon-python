@@ -5,7 +5,6 @@ description: >-
   Créer, éditer et gérer des scripts Python (start/stop/status),
   terminal web intégré, accès API Supervisor, proxy dynamique
   pour les scripts exposant un service web.
-url: ""
 arch:
   - amd64
   - aarch64
