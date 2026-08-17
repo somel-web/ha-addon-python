@@ -1,5 +1,5 @@
 name: "Python Script Manager"
-version: "0.1.1"
+version: "0.1.2"
 slug: python_manager
 description: >-
   Créer, éditer et gérer des scripts Python (start/stop/status),
